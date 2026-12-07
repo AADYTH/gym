@@ -1351,7 +1351,6 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#020203] text-[#F5F5F7] antialiased selection:bg-[#E02030] selection:text-white">
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
         body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: #020203; }
         .font-mono { font-family: 'JetBrains Mono', monospace; }
         .tabular-nums { font-variant-numeric: tabular-nums; }
